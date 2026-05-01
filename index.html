@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Finder SPA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Movie Search App</h1>
+            <div class="search-container">
+                <div class="main-search">
+                    <input type="text" id="searchInput" placeholder="Enter movie title...">
+                    <button id="searchBtn">Search</button>
+                </div>
+                
+                <input type="number" id="yearInput" placeholder="Year (Optional)">
+
+                <div id="searchHistory" class="history-container"></div>
+            </div>
+        </header>
+                        
+        <main id="movieDisplay">
+            <p class="placeholder-text">Search for a movie to see details.</p>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
